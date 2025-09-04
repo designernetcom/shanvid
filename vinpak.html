@@ -240,7 +240,7 @@
                                         </li>
                                     </ul>
                                 </li> -->
-                                        <li class="menu-item-has-children">
+                                                                                <li class="menu-item-has-children">
                                             <a href="javascript:void(0)">Our Portfolio ▸</a>
                                             <ul class="submenu">
                                                 <li class="menu-item-has-children">
@@ -249,19 +249,20 @@
                                                         <li><a href="cnc.html">CNC Machine</a></li>
                                                         <li><a href="kent.html">Kent Grinding Machine</a></li>
                                                         <li><a href="edm.html">EDM Machine</a></li>
-                                                        <li><a href="tossboring.html">TOSS Boring Machine</a></li>
+                                                        <!-- <li><a href="tossboring.html">TOSS Boring Machine</a></li> -->
                                                         <li><a href="radial.html">Radial Drilling Machine</a></li>
                                                         <li><a href="crane.html">Crane Capacity Machine</a></li>
                                                     </ul>
                                                 </li>
-                                                <li><a href="mazak530.html">Mazak 530-C Machines</a></li>
-                                                <li><a href="hass.html">Hass VF-3YT Machines</a></li>
-                                                <li><a href="bfw.html">BFW BMV 80 TC20 Machines</a></li>
-                                                <li><a href="tosw9.html">TOS W9 Machines</a></li>
+                                                <li><a href="stm.html">STM VL 1050</a></li>
+                                                <li><a href="cvm.html">CVM 1060</a></li>
+                                                <li><a href="ams.html">AMS 540V</a></li>
+                                                <li><a href="vinpak.html">VINPAK</a></li>
+                                                <li><a href="lathe.html">LATHE</a></li>
+                                                <li><a href="surfacegrinding.html">SURFACE GRINDING</a></li>
                                                 <li><a href="toolmidification.html">Tool Modification &amp; ECN jobs</a></li>
                                             </ul>
                                         </li>
-
 
                                 <!-- elements menu -->
                                 <li class="">
@@ -449,7 +450,7 @@
                         <h4 class="offcanvas-title-meta">Contact Info</h4>
                         <ul>
                             <li class="d-flex align-items-center gap-15">
-                                <div class="offcanvas-contact-icon">
+                                <div class="offcanvas-contact-icon" style="width: 130px;">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
                                         <path d="M11.8768 9.68475C11.3059 10.835 10.5331 11.9818 9.74128 13.0109C8.95198 14.0368 8.15999 14.9249 7.5643 15.5572C7.48514 15.6412 7.40956 15.7206 7.33802 15.7951C7.26648 15.7206 7.1909 15.6412 7.11174 15.5572C6.51605 14.9249 5.72406 14.0368 4.93476 13.0109C4.14299 11.9818 3.37019 10.835 2.79925 9.68475C2.22242 8.52266 1.89032 7.43373 1.89032 6.5C1.89032 3.50846 4.32934 1.08333 7.33802 1.08333C10.3467 1.08333 12.7857 3.50846 12.7857 6.5C12.7857 7.43373 12.4536 8.52266 11.8768 9.68475ZM7.33802 17.3333C7.33802 17.3333 13.8753 11.1732 13.8753 6.5C13.8753 2.91015 10.9484 0 7.33802 0C3.7276 0 0.800781 2.91015 0.800781 6.5C0.800781 11.1732 7.33802 17.3333 7.33802 17.3333Z" fill="#6D6D6D"></path>
                                         <path d="M7.33802 8.66667C6.13455 8.66667 5.15894 7.69662 5.15894 6.5C5.15894 5.30338 6.13455 4.33333 7.33802 4.33333C8.54149 4.33333 9.5171 5.30338 9.5171 6.5C9.5171 7.69662 8.54149 8.66667 7.33802 8.66667ZM7.33802 9.75C9.14323 9.75 10.6066 8.29492 10.6066 6.5C10.6066 4.70507 9.14323 3.25 7.33802 3.25C5.53281 3.25 4.0694 4.70507 4.0694 6.5C4.0694 8.29492 5.53281 9.75 7.33802 9.75Z" fill="#6D6D6D"></path>
@@ -534,8 +535,8 @@
     }
 
     .machine-image img {
-      width: 100%;
-      border-radius: 6px;
+width: 80%;
+    border-radius: 15px
     }
 
     .machine-specs {
@@ -581,48 +582,193 @@
         text-align: center;
       }
     }
+  
+
+
+  .section h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    background: #333;
+    color: white;
+    padding: 15px;
+    margin-bottom: 30px;
+  }
+
+  .content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+
+  /* Image Slider */
+  .slider {
+    position: relative;
+    width: 400px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  .slides {
+    display: flex;
+    width: 200%; /* since you have 2 slides */
+    transition: margin-left 0.6s ease;
+  }
+
+  .slides img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+  }
+
+  /* Hide radio buttons */
+  input[type="radio"] {
+    display: none;
+  }
+
+  /* Slide positions */
+  #slide1:checked ~ .slides {
+    margin-left: 0;
+  }
+  #slide2:checked ~ .slides {
+    margin-left: -100%;
+  }
+
+  /* Arrows */
+  .navigation-manual {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+  }
+
+  .manual-btn {
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 50%;
+    user-select: none;
+    transition: background 0.3s;
+  }
+
+  .manual-btn:hover {
+    background: #0077cc;
+  }
+
+  /* Text Box */
+  .text-box {
+    flex: 1 1 300px;
+  }
+
+  .text-box h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .text-box h3 span.green {
+    color: black;
+  }
+
+  .text-box h3 span.blue {
+    color: #db7100;
+    text-decoration: underline;
+  }
+
+  .text-box ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .text-box ul li {
+    text-align: left;
+    font-size: 16px;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 25px;
+  }
+
+  .text-box ul li::before {
+    content: "✔";
+    color: #db7100;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+
+  /* ✅ Mobile Responsive */
+  @media (max-width: 768px) {
+    .section {
+      padding: 20px;
+      margin-bottom: -135px;
+    }
+
+    .content {
+      flex-direction: column;
+      text-align: center;
+      gap: 25px;
+    }
+
+    .slider {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .slides img {
+      width: 100%;
+      height: auto;
+    }
+
+    .text-box h3 {
+      font-size: 20px;
+    }
+
+    .text-box ul li {
+      font-size: 14px;
+    }
+  }
 </style>
 
- <div class="section">
-    <div class="title">TOS W9 Machine</div>
 
-    <div class="machine-container">
+
+ <div class="section">
+    <div class="title">TOOL ROOM MACHINES & FACILITIES</div>
+  <div class="content">
+
+    <!-- Image Slider -->
+ 
+      <!-- <input type="radio" name="slide" id="slide1" checked>
+      <input type="radio" name="slide" id="slide2"> -->
+
+      <div class="machine-container">
       <!-- Machine Image -->
       <div class="machine-image">
-        <img src="./assets/images/b4.jpg" alt="Mazak Machine">
+        <img src="./assets/images/p1.jpg" alt="Mazak Machine">
       </div>
 
- <!-- Machine Specs -->
-      <div class="machine-specs">
-        <!-- <h2>TOS W9 Machine</h2> -->
-        <table>
-          <thead>
-            <tr>
-              <th>Sr. No</th>
-              <th>Description</th>
-              <th>Specifications</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>1</td><td>Travel</td><td>1200*1000</td></tr>
-            <tr><td>2</td><td>Table Size</td><td>1100*1000</td></tr>
-            <tr><td>3</td><td>Carrying Capacity</td><td>3.0 TON</td></tr>
-            <tr><td>4</td><td>T Slot Width</td><td>20</td></tr>
-            <tr><td>5</td><td>Tool Type Taper</td><td>MT5</td></tr>
-            <tr><td>6</td><td>Spindle Speed</td><td>1400</td></tr>
-            <tr><td>7</td><td>Max Feed</td><td>8000/M</td></tr>
-            <tr><td>8</td><td>Spindle Motor</td><td>10 HP</td></tr>
-            <tr><td>9</td><td>Tool Changer</td><td>-</td></tr>
-            <tr><td>10</td><td>Air Pressure</td><td>-</td></tr>
-            <tr><td>11</td><td>Controller</td><td>-</td></tr>
-            <tr><td>12</td><td>Coolant Tank</td><td>-</td></tr>
-          </tbody>
-        </table>
-      </div>
+    <!-- Text Section -->
+    <div class="text-box">
+      <h3><span class="green">VINPAK - EDM</span></h3>
+      <ul>
+        <li><strong>MAKE - </strong>VINPAK</li>
+        <li><strong>BED SIZE - </strong>600*400*350MM</li>
+        <li><strong>SPARKING ACCURACY - </strong>0.005MM</li>
+        <li><strong>Power Supply - </strong>CNC / Manual EDM generator with pulse control</li>
+        <li><strong>Dielectric System - </strong>Oil-based</li>
+    </ul>
     </div>
   </div>
-
-
+      </div>
+  </div>
+</section>
 
 
 
